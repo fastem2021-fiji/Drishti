@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Drishti ❤️</title>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+        color: #fff;
+        text-align: center;
+        overflow: hidden;
+    }
+
+    .container {
+        position: relative;
+        top: 50%;
+        transform: translateY(-50%);
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 40px;
+        animation: fadeIn 2s ease-in-out;
+    }
+
+    p {
+        font-size: 20px;
+        margin: 20px 0;
+        animation: fadeIn 3s ease-in-out;
+    }
+
+    button {
+        padding: 15px 30px;
+        font-size: 18px;
+        border: none;
+        border-radius: 30px;
+        cursor: pointer;
+        margin: 10px;
+        background-color: #fff;
+        color: #e91e63;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        transform: scale(1.1);
+    }
+
+    #proposal {
+        display: none;
+        margin-top: 30px;
+        animation: fadeIn 2s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+        from {opacity: 0;}
+        to {opacity: 1;}
+    }
+
+    .heart {
+        position: fixed;
+        color: red;
+        font-size: 24px;
+        animation: float 5s linear infinite;
+    }
+
+    @keyframes float {
+        from {transform: translateY(100vh);}
+        to {transform: translateY(-10vh);}
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Hi Drishti ❤️</h1>
+    <p>
+        From the day you came into my life, everything changed.  
+        You became my peace, my happiness, my strength, and my everything.
+    </p>
+
+    <button onclick="showProposal()">Click here my love 💌</button>
+
+    <div id="proposal">
+        <h2>Drishti,</h2>
+        <p>
+            I don’t want a life where you are not by my side.  
+            I don’t want a future that doesn’t have your smile in it.  
+            I don’t want a world where you are not mine.
+        </p>
+
+        <h2>Will you marry me?</h2>
+
+        <button onclick="yes()">YES ❤️</button>
+        <button onclick="no()">NO 😜</button>
+    </div>
+</div>
+
+<script>
+function showProposal() {
+    document.getElementById("proposal").style.display = "block";
+    createHearts();
+}
+
+function yes() {
+    alert("YAYYY!!! ❤️ Shahil is the luckiest man alive!");
+}
+
+function no() {
+    alert("Error! This button doesn’t work 😜 Try YES again!");
+}
+
+function createHearts() {
+    setInterval(() => {
+        const heart = document.createElement("div");
+        heart.classList.add("heart");
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.innerHTML = "❤️";
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+            heart.remove();
+        }, 5000);
+    }, 300);
+}
+</script>
+
+</body>
+</html>
